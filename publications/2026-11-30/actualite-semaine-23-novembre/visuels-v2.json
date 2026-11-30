@@ -1,0 +1,90 @@
+{
+ "visuels": [
+  {
+   "gabarit": "liste",
+   "fichier": "v2-01-sommaire.png",
+   "rubrique": "L’IA cette semaine",
+   "position": 1,
+   "total": 6,
+   "titre": "L’IA en Suisse romande, semaine du 23 novembre",
+   "sous": "Les faits vérifiés de la semaine, sources à l’appui.",
+   "elements": [
+    [
+     "La Confédération confirme des cyberattaques par agents IA"
+    ],
+    [
+     "Genève veut un agent IA public sur l’assurance-maladie"
+    ],
+    [
+     "OpenAI annonce un ChatGPT qui suit mieux les consignes"
+    ],
+    [
+     "Google relie Gmail, Drive et Agenda aux agents IA"
+    ]
+   ],
+   "note": "Faites défiler →",
+   "droite": "cimeria.ch"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v2-02-fait.png",
+   "position": 2,
+   "total": 6,
+   "rubrique": "À la une",
+   "kicker": "24 novembre 2026 · Office fédéral de la cybersécurité",
+   "cle": "24 heures",
+   "cle_legende": "Le délai maximal, selon l’office, pour installer les mises à jour de sécurité critiques des systèmes exposés à Internet.",
+   "titre": "La Confédération confirme les premières cyberattaques par agents IA",
+   "resume": "Ces agents exploitent les mots de passe faciles à deviner. Les systèmes ont été compromis dans tous les cas connus. Toute organisation peut être visée.",
+   "source": "Office fédéral de la cybersécurité, 24 novembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v2-03-fait.png",
+   "position": 3,
+   "total": 6,
+   "rubrique": "En Suisse",
+   "kicker": "26 novembre 2026 · Grand Conseil de Genève",
+   "cle": "350’000",
+   "cle_legende": "Le service cantonal concerné reçoit plus de 350’000 appels par an.",
+   "titre": "Genève veut un agent IA public et gratuit sur l’assurance-maladie",
+   "resume": "Motion adoptée par 69 oui et 7 abstentions. Le texte veut un agent qui renseigne sans rien décider et protège les données des assurés.",
+   "source": "Grand Conseil de Genève (motion M 3288) et RTS"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v2-04-fait.png",
+   "position": 4,
+   "total": 6,
+   "rubrique": "Tech et outils",
+   "kicker": "23 novembre 2026 · OpenAI",
+   "cle": "ChatGPT",
+   "cle_legende": "Une version de GPT-6.2, réglée pour la conversation courante, en déploiement mondial.",
+   "titre": "OpenAI annonce un ChatGPT qui suit mieux les consignes détaillées",
+   "resume": "Il traite aussi mieux les recherches en ligne. Les offres Plus, Pro et Business en profitent. En Enterprise, cela dépend des réglages de l’administrateur.",
+   "source": "OpenAI, notes de version, 23 novembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v2-05-fait.png",
+   "position": 5,
+   "total": 6,
+   "rubrique": "Tech et outils",
+   "kicker": "24 novembre 2026 · Google",
+   "cle": "1er février 2027",
+   "cle_legende": "Dès cette date, un agent IA passe par les accès officiels de Google pour atteindre vos données.",
+   "titre": "Google relie Gmail, Drive et Agenda aux agents IA",
+   "resume": "L’administrateur gère l’accès des agents externes et peut exiger votre confirmation pour les actions sensibles. Vos règles contre les fuites de données s’appliquent aussi.",
+   "source": "Google, annonce du 24 novembre 2026"
+  },
+  {
+   "gabarit": "cas_fin",
+   "fichier": "v2-06-fin.png",
+   "position": 6,
+   "total": 6,
+   "rubrique": "Chaque semaine",
+   "titre": "Abonnez-vous pour suivre l’actualité IA.",
+   "texte": "Chaque lundi, les faits vérifiés de l’IA en Suisse romande. L’article complet est en lien dans la bio."
+  }
+ ]
+}
