@@ -1,0 +1,106 @@
+{
+ "visuels": [
+  {
+   "gabarit": "liste",
+   "fichier": "v1-01-sommaire.png",
+   "rubrique": "L’IA cette semaine",
+   "position": 1,
+   "total": 7,
+   "titre": "L’IA en Suisse romande, semaine du 23 novembre",
+   "sous": "Les faits vérifiés de la semaine, sources à l’appui.",
+   "elements": [
+    [
+     "La Confédération confirme des cyberattaques par agents IA"
+    ],
+    [
+     "Genève veut un agent IA public sur l’assurance-maladie"
+    ],
+    [
+     "OpenAI annonce un ChatGPT qui suit mieux les consignes"
+    ],
+    [
+     "Google relie Gmail, Drive et Agenda aux agents IA"
+    ],
+    [
+     "Nvidia réintègre son patron Jensen Huang"
+    ]
+   ],
+   "note": "Faites défiler →",
+   "droite": "cimeria.ch"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-02-fait.png",
+   "position": 2,
+   "total": 7,
+   "rubrique": "À la une",
+   "kicker": "24 novembre 2026 · Office fédéral de la cybersécurité",
+   "cle": "24 heures",
+   "cle_legende": "Le délai maximal pour installer les correctifs de sécurité critiques, selon l’office.",
+   "titre": "La Confédération confirme les premières cyberattaques par agents IA",
+   "resume": "Ces agents cherchent seuls les failles, comme les mots de passe faciles à deviner. Les systèmes ont été compromis dans tous les cas connus.",
+   "source": "Office fédéral de la cybersécurité, 24 novembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-03-fait.png",
+   "position": 3,
+   "total": 7,
+   "rubrique": "En Suisse",
+   "kicker": "26 novembre 2026 · Grand Conseil de Genève",
+   "cle": "350’000",
+   "cle_legende": "Le service cantonal concerné reçoit plus de 350’000 appels par an.",
+   "titre": "Genève veut un agent IA public et gratuit sur l’assurance-maladie",
+   "resume": "Le Grand Conseil a adopté la motion par 69 oui et 7 abstentions. Selon le texte, l’agent répond aux assurés sans prendre aucune décision.",
+   "source": "Grand Conseil de Genève (motion M 3288) et RTS"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-04-fait.png",
+   "position": 4,
+   "total": 7,
+   "rubrique": "Tech et outils",
+   "kicker": "23 novembre 2026 · OpenAI",
+   "cle": "ChatGPT",
+   "cle_legende": "Une version de GPT-6.2 équipe l’onglet Chat, en déploiement mondial.",
+   "titre": "OpenAI annonce un ChatGPT qui suit mieux les consignes détaillées",
+   "resume": "Il traite aussi mieux les demandes qui exigent une recherche en ligne. La mise à jour concerne les offres Plus, Pro, Business et Enterprise.",
+   "source": "OpenAI, notes de version, 23 novembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-05-fait.png",
+   "position": 5,
+   "total": 7,
+   "rubrique": "Tech et outils",
+   "kicker": "24 novembre 2026 · Google",
+   "cle": "1er février 2027",
+   "cle_legende": "Dès cette date, un agent IA passe par les accès officiels de Google pour atteindre vos données.",
+   "titre": "Google relie Gmail, Drive et Agenda aux agents IA",
+   "resume": "L’administrateur gère l’accès des agents externes et peut exiger votre confirmation pour les actions sensibles. Les règles contre les fuites de données s’appliquent.",
+   "source": "Google, annonce du 24 novembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-06-fait.png",
+   "position": 6,
+   "total": 7,
+   "rubrique": "Économie de l’IA",
+   "kicker": "23 novembre 2026 · Nvidia",
+   "cle": "Unanimité",
+   "cle_legende": "Le vote du conseil d’administration sur le retour de Jensen Huang.",
+   "titre": "Nvidia réintègre Jensen Huang comme président et directeur général",
+   "resume": "Le conseil s’appuie sur l’avis du gouvernement des États-Unis. L’enquête des administrateurs indépendants ira à son terme.",
+   "source": "Nvidia, communiqué du 23 novembre 2026"
+  },
+  {
+   "gabarit": "cas_fin",
+   "fichier": "v1-07-fin.png",
+   "position": 7,
+   "total": 7,
+   "rubrique": "Chaque semaine",
+   "titre": "Abonnez-vous pour suivre l’actualité IA.",
+   "texte": "Chaque lundi, les faits vérifiés de l’IA en Suisse romande. L’article complet est en lien dans la bio."
+  }
+ ]
+}
