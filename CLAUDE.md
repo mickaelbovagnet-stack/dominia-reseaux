@@ -104,7 +104,12 @@ Envoyer la planche, le premier commentaire et un court récapitulatif. Mick vali
 1. Partir d'une source officielle vérifiée, liée dans le post, ou de l'article hebdomadaire « L'IA cette semaine » publié le lundi sur cimeria.ch.
 2. Un carrousel sur les trois réseaux, avec les principaux faits de la semaine et jamais un seul (demande de Mick du 17 novembre 2026). Instagram en carrousel, LinkedIn en document PDF, Facebook en album. Le carrousel enchaîne un sommaire (`liste`, rubrique « L'IA cette semaine »), une diapositive `fait_cle` par fait (5 au plus), fonds anthracite et clair en alternance, chacune ancrée par un élément clé en très grand (date, chiffre, mot), avec la section de l'article en rubrique (À la une, En Suisse, Tech et outils, Économie de l'IA), et une fin (`cas_fin`, « Abonnez-vous pour suivre l'actualité IA. »).
 3. L'agenda des événements (gabarit `agenda`, 5 événements au plus par visuel, au-delà un carrousel de deux visuels) part des fichiers de `dominia-site/src/content/evenements`. Seuls les organisateurs de `organisateurs.json` sont nommés.
-4. Une seule relecture, celle du client type.
+4. Une relecture en trois points de vue (demande de Mick du 30 novembre 2026) :
+   - un dirigeant de PME romand : est-ce que cela le concerne et que doit-il faire ;
+   - un cadre : chaque terme se comprend sans jargon (par exemple « conversation courante » plutôt que « onglet Chat ») et il sait si l'offre de son entreprise est concernée ;
+   - une fiduciaire : protection des données, accès à sécuriser, règles de conformité.
+
+   Un fait qui ne change rien pour une PME romande (par exemple un changement de direction chez un géant de la tech) est écarté du carrousel, même s'il figure dans les points clés de l'article. Les corrections sont appliquées avant le dépôt dans Buffer.
 5. Brouillons LinkedIn et Facebook déposés dans Buffer avant 8 h.
 
 ## Plan de communication automatisé (validé par Mick le 17 novembre 2026, simplifié le même jour)
