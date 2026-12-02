@@ -1,0 +1,70 @@
+{
+ "visuels": [
+  {
+   "gabarit": "cas_couverture",
+   "rubrique": "Cas pratique",
+   "fichier": "v1-01-couverture.png",
+   "position": 1,
+   "total": 5,
+   "titre": "PowerPoint avec l’IA, le texte d’abord",
+   "sous": "Le fond, une maquette grise, puis votre charte, en une heure environ.",
+   "note": "Exemple fictif d’une présentation à un comité de direction.",
+   "droite": "Faites défiler →",
+   "graphisme": "powerpoint-ia-presentation"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v1-02-etape-1.png",
+   "position": 2,
+   "total": 5,
+   "etapes": 3,
+   "etape": 1,
+   "mot": "Le texte",
+   "ajout": "Prends le rôle d’un expert en rédaction. Propose le plan, sept diapositives au plus, un titre qui affirme par ligne.",
+   "rend": [
+    "Le plan, puis chaque diapositive.",
+    "Une relecture à la place du comité."
+   ],
+   "reste": "Chaque chiffre contre vos notes.",
+   "lib_reste": "Vous vérifiez"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v1-03-etape-2.png",
+   "position": 3,
+   "total": 5,
+   "etapes": 3,
+   "etape": 2,
+   "mot": "La maquette",
+   "ajout": "Prends le rôle d’un expert en graphiques et en ergonomie. Crée le fichier PowerPoint en nuances de gris, sans logo ni image.",
+   "rend": [
+    "Le fichier en quatre minutes environ.",
+    "Ses choix et ses hésitations."
+   ],
+   "reste": "Ce que le comité doit voir en premier.",
+   "lib_reste": "Vous indiquez"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v1-04-etape-3.png",
+   "position": 4,
+   "total": 5,
+   "etapes": 3,
+   "etape": 3,
+   "mot": "La charte",
+   "ajout": "Prends le rôle d’un expert en design. Applique la charte jointe à la maquette. Ne change ni les titres ni les chiffres.",
+   "rend": [
+    "Les couleurs et les polices de l’entreprise.",
+    "Les règles qu’il n’a pas pu appliquer."
+   ],
+   "reste": "Comparer le fichier à la charte, page ouverte à côté."
+  },
+  {
+   "gabarit": "cas_fin",
+   "fichier": "v1-05-fin.png",
+   "position": 5,
+   "total": 5,
+   "texte": "Le prompt de l’étape 1 est en commentaire. L’article et les quatre prompts sont en lien dans la bio."
+  }
+ ]
+}

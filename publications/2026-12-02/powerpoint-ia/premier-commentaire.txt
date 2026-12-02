@@ -1,0 +1,8 @@
+Le prompt de l’étape 1, à adapter à votre présentation. L’exemple est fictif. Joignez vos notes de travail, puis répondez aux questions de Claude une à une.
+
+Contexte : je suis responsable du service sinistres de Lacustra Assurances SA, à Lancy. Le 15 décembre 2026, je présente au comité de direction un pilote de déclaration de sinistre en ligne. J'ai 15 minutes et je dois obtenir trois décisions.
+Consigne : prends le rôle d'un expert en rédaction de présentations de projet. Pose-moi d'abord, une à une, les questions dont tu as besoin. Propose ensuite le plan d'ensemble, 7 diapositives au plus, un titre qui affirme par ligne. Attends ma validation, puis rédige les diapositives une à une.
+Contenu : mes notes de travail sont dans le fichier joint. N'ajoute aucun chiffre ni aucune information qui n'y figure pas.
+Cadre : du texte seulement, aucun fichier pour l'instant. Pour chaque diapositive, le titre, le message en une phrase, trois points au plus et le visuel souhaité.
+
+Le prompt de relecture, la maquette grise et la charte sont dans l’article, en lien dans la bio.
