@@ -1,0 +1,70 @@
+{
+ "visuels": [
+  {
+   "gabarit": "cas_couverture",
+   "rubrique": "Cas pratique",
+   "fichier": "v2-01-couverture.png",
+   "position": 1,
+   "total": 5,
+   "titre": "Préparer un PowerPoint avec l’IA",
+   "sous": "Claude rédige le contenu, construit la structure des diapositives, puis applique la charte de votre entreprise.",
+   "note": "Exemple fictif d’une présentation à un comité de direction.",
+   "droite": "Faites défiler →",
+   "graphisme": "powerpoint-ia-presentation-reseaux"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v2-02-etape-1.png",
+   "position": 2,
+   "total": 5,
+   "etapes": 3,
+   "etape": 1,
+   "mot": "Le contenu",
+   "ajout": "Prends le rôle d’un expert en rédaction. Propose le plan, sept diapositives au plus, un titre qui affirme par ligne.",
+   "rend": [
+    "Le plan, puis chaque diapositive.",
+    "Une relecture à la place du comité."
+   ],
+   "reste": "Chaque chiffre contre vos notes.",
+   "lib_reste": "Vous vérifiez"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v2-03-etape-2.png",
+   "position": 3,
+   "total": 5,
+   "etapes": 3,
+   "etape": 2,
+   "mot": "La structure",
+   "ajout": "Prends le rôle d’un expert en graphiques et en ergonomie. Crée le fichier PowerPoint en nuances de gris, sans logo ni image.",
+   "rend": [
+    "Le fichier en quatre minutes environ.",
+    "Ses choix et ses hésitations."
+   ],
+   "reste": "Ce que le comité doit voir en premier.",
+   "lib_reste": "Vous indiquez"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v2-04-etape-3.png",
+   "position": 4,
+   "total": 5,
+   "etapes": 3,
+   "etape": 3,
+   "mot": "L’esthétique",
+   "ajout": "Prends le rôle d’un expert en design. Applique la charte jointe à la maquette. Ne change ni les titres ni les chiffres.",
+   "rend": [
+    "Les couleurs et les polices de l’entreprise.",
+    "Les règles qu’il n’a pas pu appliquer."
+   ],
+   "reste": "Comparer le fichier à la charte, page ouverte à côté."
+  },
+  {
+   "gabarit": "cas_fin",
+   "fichier": "v2-05-fin.png",
+   "position": 5,
+   "total": 5,
+   "texte": "Le prompt de l’étape 1 est en commentaire. L’article et les quatre prompts sont en lien dans la bio."
+  }
+ ]
+}
