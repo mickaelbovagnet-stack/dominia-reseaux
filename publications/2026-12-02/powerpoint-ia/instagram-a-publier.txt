@@ -1,0 +1,40 @@
+INSTAGRAM, cas pratique « Préparer un PowerPoint avec l’IA » (v2)
+
+Ordre des images : v2-01-couverture.png, v2-02-etape-1.png, v2-03-etape-2.png, v2-04-etape-3.png, v2-05-fin.png
+
+=== LÉGENDE ===
+
+Une présentation convainc par son déroulé avant sa mise en page.
+
+Avec l’IA, le contenu vient d’abord. Claude rédige le plan puis chaque diapositive et relit le tout à la place de votre public. Il construit ensuite la structure, une maquette en nuances de gris, sans couleur ni logo. L’esthétique vient en dernier, avec la charte de l’entreprise jointe en PDF. À chaque étape, Claude reçoit un rôle d’expert différent.
+
+Dans l’exemple fictif, la responsable du service sinistres d’un assureur de Lancy présente un pilote à son comité de direction, en sept diapositives au plus.
+
+Claude propose, le jugement reste le vôtre. Contrôlez chaque chiffre contre vos notes et comparez le fichier final à la charte. Vos documents internes restent dans le compte fourni par votre entreprise.
+
+Enregistrez ce post pour votre prochaine présentation. Le prompt de l’étape 1 est en premier commentaire, l’article et les quatre prompts en lien dans la bio.
+
+#intelligenceartificielle #powerpoint #claude #cadres #suisseromande
+
+=== TEXTES ALTERNATIFS ===
+
+1. Couverture du cas pratique Cimeria « Préparer un PowerPoint avec l’IA ». Claude rédige le contenu, construit la structure des diapositives, puis applique la charte de votre entreprise. Graphisme sur fond anthracite, une feuille de texte, puis une diapositive en gris, puis la même diapositive en couleurs. Exemple fictif d’une présentation à un comité de direction.
+
+2. PowerPoint avec l’IA, étape 1 sur 3, le contenu. Vous ajoutez « Prends le rôle d’un expert en rédaction. Propose le plan, sept diapositives au plus, un titre qui affirme par ligne. » L’IA vous rend le plan puis chaque diapositive, avec une relecture à la place du comité. Vous vérifiez chaque chiffre contre vos notes.
+
+3. PowerPoint avec l’IA, étape 2 sur 3, la structure. Vous ajoutez « Prends le rôle d’un expert en graphiques et en ergonomie. Crée le fichier PowerPoint en nuances de gris, sans logo ni image. » L’IA vous rend le fichier en quatre minutes environ, avec ses choix et ses hésitations. Vous indiquez ce que le comité doit voir en premier.
+
+4. PowerPoint avec l’IA, étape 3 sur 3, l’esthétique. Vous ajoutez « Prends le rôle d’un expert en design. Applique la charte jointe à la maquette. Ne change ni les titres ni les chiffres. » L’IA vous rend les couleurs et les polices de l’entreprise, puis les règles qu’elle n’a pas pu appliquer. Votre part, comparer le fichier à la charte, page ouverte à côté.
+
+5. Enregistrez ce post pour le retrouver. Le prompt de l’étape 1 est en commentaire, l’article et les quatre prompts en lien dans la bio. Portrait de Mickaël Bovagnet, auteur du guide, Cimeria.
+
+=== PREMIER COMMENTAIRE ===
+
+Le prompt de l’étape 1, à adapter à votre présentation. L’exemple est fictif. Joignez vos notes de travail, puis répondez aux questions de Claude une à une.
+
+Contexte : je suis responsable du service sinistres de Lacustra Assurances SA, à Lancy. Le 15 décembre 2026, je présente au comité de direction un pilote de déclaration de sinistre en ligne. J'ai 15 minutes et je dois obtenir trois décisions.
+Consigne : prends le rôle d'un expert en rédaction de présentations de projet. Pose-moi d'abord, une à une, les questions dont tu as besoin. Propose ensuite le plan d'ensemble, 7 diapositives au plus, un titre qui affirme par ligne. Attends ma validation, puis rédige les diapositives une à une.
+Contenu : mes notes de travail sont dans le fichier joint. N'ajoute aucun chiffre ni aucune information qui n'y figure pas.
+Cadre : du texte seulement, aucun fichier pour l'instant. Pour chaque diapositive, le titre, le message en une phrase, trois points au plus et le visuel souhaité.
+
+Le prompt de relecture, la maquette grise et la charte sont dans l’article, en lien dans la bio.
