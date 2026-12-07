@@ -1,0 +1,90 @@
+{
+ "visuels": [
+  {
+   "gabarit": "liste",
+   "fichier": "v2-01-sommaire.png",
+   "rubrique": "L’IA cette semaine",
+   "position": 1,
+   "total": 6,
+   "titre": "L’IA en Suisse romande, semaine du 30 novembre",
+   "sous": "Les faits vérifiés de la semaine, sources à l’appui.",
+   "elements": [
+    [
+     "Un prestataire informatique touché par une cyberattaque par IA"
+    ],
+    [
+     "ChatGPT travaille désormais entre deux conversations"
+    ],
+    [
+     "Le cloud public d’Infomaniak jusqu’à 3 fois plus cher"
+    ],
+    [
+     "L’IA dans l’éducation, priorité fédérale pour 2027"
+    ]
+   ],
+   "note": "Faites défiler →",
+   "droite": "cimeria.ch"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v2-02-fait.png",
+   "position": 2,
+   "total": 6,
+   "rubrique": "En Suisse",
+   "kicker": "2 décembre 2026 · SRF",
+   "cle": "3 réussies",
+   "cle_legende": "Sur dix cyberattaques par IA signalées en Suisse, selon l’Office fédéral de la cybersécurité.",
+   "titre": "Un prestataire informatique parmi les victimes de cyberattaques par IA",
+   "resume": "Une institution de formation et une autorité cantonale ont aussi été touchées. Les deux entreprises financières visées ont résisté. Les noms ne sont pas communiqués.",
+   "source": "SRF, d’après l’Office fédéral de la cybersécurité"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v2-03-fait.png",
+   "position": 3,
+   "total": 6,
+   "rubrique": "Tech et outils",
+   "kicker": "2 décembre 2026 · OpenAI",
+   "cle": "Messagerie",
+   "cle_legende": "Vous pouvez relier ces nouveaux assistants à votre messagerie, votre calendrier et Google Drive.",
+   "titre": "ChatGPT travaille désormais entre deux conversations, en Suisse aussi",
+   "resume": "Offres Plus, Pro et Business. Activés d’office dans ChatGPT Enterprise, sauf si l’administrateur les désactive. OpenAI dit renforcer leur respect de vos instructions.",
+   "source": "OpenAI, annonce du 2 décembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v2-04-fait.png",
+   "position": 4,
+   "total": 6,
+   "rubrique": "Économie de l’IA",
+   "kicker": "30 novembre 2026 · Infomaniak",
+   "cle": "×3",
+   "cle_legende": "Pour les seuls serveurs virtuels de plus de 8 Go de mémoire vive, dès le 1er janvier 2027.",
+   "titre": "Le cloud public d’Infomaniak jusqu’à 3 fois plus cher en janvier",
+   "resume": "Les petits serveurs coûteront 1,3 fois plus. Infomaniak invoque le prix du matériel tiré par l’IA.",
+   "source": "Infomaniak, annonce du 30 novembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v2-05-fait.png",
+   "position": 5,
+   "total": 6,
+   "rubrique": "À la une",
+   "kicker": "4 décembre 2026 · Conseil fédéral",
+   "cle": "Formation",
+   "cle_legende": "L’IA dans l’éducation, l’une des quatre priorités numériques de la Confédération pour 2027.",
+   "titre": "Le Conseil fédéral fait de l’IA dans l’éducation une priorité 2027",
+   "resume": "Une formation adaptée permet à chacun d’exploiter son potentiel professionnel, selon la stratégie. Elle engage l’administration fédérale et sert de cadre à l’économie.",
+   "source": "Conseil fédéral, communiqué du 4 décembre 2026"
+  },
+  {
+   "gabarit": "cas_fin",
+   "fichier": "v2-06-fin.png",
+   "position": 6,
+   "total": 6,
+   "rubrique": "Chaque semaine",
+   "titre": "Abonnez-vous pour suivre l’actualité IA.",
+   "texte": "Chaque lundi, les faits vérifiés de l’IA en Suisse romande. L’article complet est en lien dans la bio."
+  }
+ ]
+}
