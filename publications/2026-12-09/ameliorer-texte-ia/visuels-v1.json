@@ -1,0 +1,70 @@
+{
+ "visuels": [
+  {
+   "gabarit": "cas_couverture",
+   "rubrique": "Cas pratique",
+   "fichier": "v1-01-couverture.png",
+   "position": 1,
+   "total": 5,
+   "titre": "Améliorer un texte avec l’IA, en deux lectures",
+   "sous": "Claude lit votre texte en expert du sujet, puis à la place de votre client. Vous choisissez les corrections.",
+   "note": "Méthode testée sur une offre commerciale fictive.",
+   "droite": "Faites défiler →",
+   "graphisme": "ameliorer-texte-ia"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v1-02-etape-1.png",
+   "position": 2,
+   "total": 5,
+   "etapes": 3,
+   "etape": 1,
+   "mot": "L’expert",
+   "ajout": "Prends le rôle d’un expert de [votre domaine]. Dis ce qui est juste, imprécis ou manquant. Ne réécris rien.",
+   "rend": [
+    "Six remarques au plus, en tableau.",
+    "Chaque passage cité entre guillemets."
+   ],
+   "reste": "Écarter les remarques qui ne valent pas pour ce client.",
+   "lib_reste": "Vous triez"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v1-03-etape-2.png",
+   "position": 3,
+   "total": 5,
+   "etapes": 3,
+   "etape": 2,
+   "mot": "Le client",
+   "ajout": "Prends le rôle de [votre lecteur], qui doit [sa décision]. Dis ce qui te rassure, ce qui te fait hésiter, puis tranche.",
+   "rend": [
+    "Ses hésitations et ses questions.",
+    "Sa décision en une phrase."
+   ],
+   "reste": "Compléter le portrait du lecteur si une réaction surprend.",
+   "lib_reste": "Vous ajustez"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v1-04-etape-3.png",
+   "position": 4,
+   "total": 5,
+   "etapes": 3,
+   "etape": 3,
+   "mot": "Le tri",
+   "ajout": "Croise ces deux analyses en accords, tensions et remarques isolées. N’arbitre pas à ma place. Numérote les lignes.",
+   "rend": [
+    "Un tableau numéroté en trois groupes.",
+    "Puis vos seules corrections, appliquées."
+   ],
+   "reste": "Choisir les lignes retenues et contrôler chaque chiffre."
+  },
+  {
+   "gabarit": "cas_fin",
+   "fichier": "v1-05-fin.png",
+   "position": 5,
+   "total": 5,
+   "texte": "Le prompt de l’étape 1 est en commentaire. L’article et les quatre prompts sont en lien dans la bio."
+  }
+ ]
+}

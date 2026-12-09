@@ -1,0 +1,8 @@
+Le prompt de l’étape 1, à adapter à votre texte. L’exemple est fictif. Joignez votre texte en fichier Word ou PDF, après avoir remplacé les noms du client et des personnes par leur rôle.
+
+Contexte : je dirige Verdanel Paysages Sàrl, une entreprise de paysagisme de 14 collaborateurs à Satigny. Je réponds à la demande d'une régie immobilière genevoise pour l'entretien annuel des extérieurs de trois immeubles. Mon offre tient en une page et part cette semaine.
+Consigne : prends le rôle d'un expert des contrats d'entretien d'espaces verts pour des immeubles locatifs. Analyse mon offre sur le fond. Dis ce qui est juste, ce qui est imprécis et ce qui manque pour qu'un professionnel la juge sérieuse. Ne réécris rien.
+Contenu : l'offre est dans le fichier joint. Appuie-toi sur ce seul texte et n'invente aucune information sur mon entreprise.
+Cadre : un tableau de six lignes au plus, classées de la plus importante à la moins importante, avec le passage concerné entre guillemets, ta remarque et sa raison. Signale à part ce dont tu n'es pas sûr.
+
+Les prompts du client, du tri et de la correction sont dans l’article, en lien dans la bio.
