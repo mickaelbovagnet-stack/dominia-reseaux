@@ -1,0 +1,92 @@
+{
+ "visuels": [
+  {
+   "gabarit": "cas_couverture",
+   "fichier": "v1-01-couverture.png",
+   "position": 1,
+   "total": 8,
+   "rubrique": "Décryptage",
+   "titre": "Claude en fiduciaire, usages et limites",
+   "sous": "Ce que l’IA prépare, ce que le logiciel fait mieux, ce qui vous reste.",
+   "graphisme": "claude-fiduciaire-usages"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-02-usages.png",
+   "position": 2,
+   "total": 8,
+   "rubrique": "Décryptage",
+   "kicker": "Baromètre Qonto et Ifop 2026, plus de 300 experts-comptables",
+   "cle": "58 %",
+   "cle_legende": "pour la recherche fiscale et juridique, premier usage de l’IA",
+   "titre": "La veille réglementaire suit, à 41 %",
+   "resume": "L’enquête porte sur des experts-comptables, pas sur des fiduciaires suisses. Cimeria n’a trouvé aucune enquête chiffrée sur leurs usages."
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-03-familles.png",
+   "position": 3,
+   "total": 8,
+   "rubrique": "Décryptage",
+   "kicker": "Analyse de Cimeria au 11 décembre 2026",
+   "cle": "9 familles",
+   "cle_legende": "de tâches où Claude livre un premier jet",
+   "titre": "Courriers, impôts, salaires, TVA, bouclement, Excel, veille",
+   "resume": "Claude lit, compare et rédige à partir de ce que vous lui confiez. La vérification de chaque chiffre ne se délègue pas."
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-04-logiciel.png",
+   "position": 4,
+   "total": 8,
+   "rubrique": "Décryptage",
+   "cle": "Saisie",
+   "cle_legende": "et imputation des pièces, d’abord dans le logiciel comptable",
+   "titre": "Claude ne voit ni votre plan comptable ni vos écritures",
+   "resume": "Selon bexio, son IA propose le compte et ne comptabilise rien sans votre accord. Refaites les totaux dans votre tableur."
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-05-risques.png",
+   "position": 5,
+   "total": 8,
+   "rubrique": "Décryptage",
+   "kicker": "Deloitte Suisse, enquête auprès de 42 réviseurs",
+   "cle": "31 %",
+   "cle_legende": "secret professionnel et protection des données, premier risque cité",
+   "titre": "Les erreurs de l’IA arrivent juste après, à 25 %",
+   "resume": "Trois pratiques contre ces erreurs. Fournir le document source, vérifier chaque référence et chaque chiffre, traiter le résultat comme un brouillon."
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-06-responsabilite.png",
+   "position": 6,
+   "total": 8,
+   "rubrique": "Décryptage",
+   "cle": "5 gestes",
+   "cle_legende": "qui restent au fiduciaire, avec ou sans IA",
+   "titre": "Vérifier, situer, juger, conseiller et signer",
+   "resume": "Vous répondez de la bonne et fidèle exécution du mandat (art. 398 CO). Claude peut produire des citations sans fondement. Joignez le texte officiel."
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-07-conditions.png",
+   "position": 7,
+   "total": 8,
+   "rubrique": "Décryptage",
+   "cle": "3 conditions",
+   "cle_legende": "avant de confier un document de client à Claude",
+   "titre": "Compte professionnel, document masqué, mandat qui ne l’interdit pas",
+   "resume": "Anthropic n’entraîne pas ses modèles par défaut sur ses offres commerciales. L’offre Team s’ouvre dès deux membres."
+  },
+  {
+   "gabarit": "cas_fin",
+   "fichier": "v1-08-fin.png",
+   "position": 8,
+   "total": 8,
+   "rubrique": "À retenir",
+   "titre": "Enregistrez ce post avant de confier un dossier à l’IA.",
+   "texte": "Le tableau des neuf familles de tâches et les sources sont dans l’article, en lien dans la bio."
+  }
+ ]
+}
