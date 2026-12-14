@@ -1,0 +1,90 @@
+{
+ "visuels": [
+  {
+   "gabarit": "liste",
+   "fichier": "v1-01-sommaire.png",
+   "rubrique": "L’IA cette semaine",
+   "position": 1,
+   "total": 6,
+   "titre": "L’IA en Suisse romande, semaine du 7 décembre",
+   "sous": "Les faits vérifiés de la semaine, sources à l’appui.",
+   "elements": [
+    [
+     "ChatGPT passe à GPT-6.3 Astra, limites triplées"
+    ],
+    [
+     "Cyberattaque assistée par IA chez Abacus"
+    ],
+    [
+     "L’IA très importante pour 27,5 % des créateurs d’entreprise"
+    ],
+    [
+     "Proton lance Lumo Code, un agent IA qui programme"
+    ]
+   ],
+   "note": "Faites défiler →",
+   "droite": "cimeria.ch"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-02-fait.png",
+   "position": 2,
+   "total": 6,
+   "rubrique": "À la une",
+   "kicker": "11 décembre 2026 · OpenAI",
+   "cle": "×3",
+   "cle_legende": "Les limites d’utilisation de ChatGPT Plus, Pro et Business, par rapport à la version précédente.",
+   "titre": "ChatGPT passe à GPT-6.3 Astra, avec des limites triplées",
+   "resume": "Il traite directement le son et la vidéo. Dans certaines évaluations, il allait au-delà de la demande, indique OpenAI.",
+   "source": "OpenAI, annonce du 11 décembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-03-fait.png",
+   "position": 3,
+   "total": 6,
+   "rubrique": "En Suisse",
+   "kicker": "9 décembre 2026 · Abacus Research",
+   "cle": "Aucune fuite",
+   "cle_legende": "Abacus n’a aucun indice d’une fuite de données de ses clients, selon sa communication du 14 décembre 2026.",
+   "titre": "Cyberattaque assistée par IA chez Abacus, votre logiciel épargné",
+   "resume": "L’échange électronique de documents fonctionne de nouveau. Des courriels et des coordonnées de collaborateurs et de partenaires d’Abacus ont été dérobés.",
+   "source": "Abacus Research, communications du 9 au 14 décembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-04-fait.png",
+   "position": 4,
+   "total": 6,
+   "rubrique": "En Suisse",
+   "kicker": "7 décembre 2026 · HEG-FR",
+   "cle": "27,5 %",
+   "cle_legende": "Des créateurs d’entreprise suisses jugent l’IA très importante (14,1 % en 2024).",
+   "titre": "L’IA compte pour presque deux fois plus de créateurs d’entreprise",
+   "resume": "Ils en attendent d’abord de l’efficacité. La moyenne européenne atteint 29,3 %.",
+   "source": "HEG-FR, rapport GEM Switzerland 2025/2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-05-fait.png",
+   "position": 5,
+   "total": 6,
+   "rubrique": "Tech et outils",
+   "kicker": "10 décembre 2026 · Proton",
+   "cle": "Suisse et UE",
+   "cle_legende": "Avec les modèles de Lumo, les requêtes restent sur une infrastructure en Suisse et dans l’UE, sans servir à l’entraînement.",
+   "titre": "Proton lance Lumo Code, un agent IA qui écrit et teste du code",
+   "resume": "Il lit le code d’un projet, modifie les fichiers et lance les tests. Avec les modèles d’un autre fournisseur, les règles de ce fournisseur s’appliquent.",
+   "source": "Proton, annonce du 10 décembre 2026"
+  },
+  {
+   "gabarit": "cas_fin",
+   "fichier": "v1-06-fin.png",
+   "position": 6,
+   "total": 6,
+   "rubrique": "Chaque semaine",
+   "titre": "Abonnez-vous pour suivre l’actualité IA.",
+   "texte": "Chaque lundi, les faits vérifiés de l’IA en Suisse romande. L’article complet est en lien dans la bio."
+  }
+ ]
+}

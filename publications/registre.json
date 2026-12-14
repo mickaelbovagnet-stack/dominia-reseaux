@@ -190,6 +190,14 @@
     "date": "2026-12-11",
     "note": "v2 (relecture dans la peau d’un fiduciaire) validée par Mick le 11 décembre 2026, programmée dans Buffer sur les trois réseaux pour le 11 décembre 2026 à 20 h"
    }
+  ],
+  "gpt-6-3-astra-abacus-cyberattaque-ia": [
+   {
+    "dossier": "2026-12-14/actualite-semaine-7-decembre",
+    "format": "actualité",
+    "date": "2026-12-14",
+    "note": "v1 en brouillon Buffer sur les trois réseaux pour le 14 décembre 2026 à 20 h, préparée à la demande de Mick"
+   }
   ]
  },
  "agenda": [
