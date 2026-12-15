@@ -20,5 +20,23 @@
   "L’IA cette semaine. Tech et outils. 10 décembre 2026, Proton. En grand, Suisse et UE. Avec les modèles de Lumo, les requêtes restent sur une infrastructure en Suisse et dans l’UE, sans servir à l’entraînement. Proton lance Lumo Code, un agent IA qui écrit et teste du code. Il lit le code d’un projet, modifie les fichiers et lance les tests. Avec les modèles d’un autre fournisseur, les règles de ce fournisseur s’appliquent. Source, Proton, annonce du 10 décembre 2026.",
   "Abonnez-vous pour suivre l’actualité IA. Chaque lundi, les faits vérifiés de l’IA en Suisse romande. L’article complet est en lien dans la bio. Photo de Mickaël Bovagnet, auteur du guide, Cimeria."
  ],
- "dueAt": "2026-12-14T20:00:00+01:00"
+ "dueAt": "2026-12-14T20:00:00+01:00",
+ "fichiers_v2": [
+  "v2-01-sommaire.png",
+  "v2-02-fait.png",
+  "v2-03-fait.png",
+  "v2-04-fait.png",
+  "v2-05-fait.png",
+  "v2-06-fin.png"
+ ],
+ "alts_v2": [
+  "Sommaire Cimeria, l’IA en Suisse romande, semaine du 7 décembre. ChatGPT passe à GPT-6.3 Astra, limites triplées. Cyberattaque assistée par IA chez Abacus. L’IA très importante pour 27,5 % des créateurs d’entreprise. Proton lance Lumo Code, un agent IA qui programme.",
+  "L’IA cette semaine. À la une. 11 décembre 2026, OpenAI. En grand, fois 3. Les limites d’utilisation de ChatGPT Plus, Pro et Business, par rapport à la version précédente. ChatGPT passe à GPT-6.3 Astra, avec des limites triplées. Il traite directement le son et la vidéo. Dans certaines évaluations, il allait au-delà de la demande, indique OpenAI. Source, OpenAI, annonce du 11 décembre 2026.",
+  "L’IA cette semaine. En Suisse. 9 décembre 2026, Abacus Research. En grand, Aucune fuite. Abacus n’a aucun indice d’une fuite de données de ses clients, selon sa communication du 14 décembre 2026. Cyberattaque assistée par IA chez Abacus, votre logiciel épargné. L’échange électronique de documents fonctionne de nouveau. Des courriels et des coordonnées de collaborateurs et de partenaires d’Abacus ont été dérobés. Source, Abacus Research, communications du 9 au 14 décembre 2026.",
+  "L’IA cette semaine. En Suisse. 7 décembre 2026, HEG-FR. En grand, 27,5 %. Des créateurs d’entreprise suisses jugent l’IA très importante, contre 14,1 % en 2024. L’IA compte pour presque deux fois plus de créateurs d’entreprise. Ils en attendent d’abord de l’efficacité. La moyenne européenne atteint 29,3 %. Source, HEG-FR, rapport GEM Switzerland 2025/2026.",
+  "L’IA cette semaine. Tech et outils. 10 décembre 2026, Proton. En grand, Lumo Code. Le nouvel agent IA de Proton lit le code d’un projet, modifie les fichiers et lance les tests. Proton lance un agent IA qui code, hébergé en Suisse et dans l’UE. Avec les modèles de Lumo, vos requêtes ne servent pas à l’entraînement. Avec ceux d’un autre fournisseur, ses propres règles s’appliquent. Source, Proton, annonce du 10 décembre 2026.",
+  "Abonnez-vous pour suivre l’actualité IA. Chaque lundi, les faits vérifiés de l’IA en Suisse romande. L’article complet est en lien dans la bio. Photo de Mickaël Bovagnet, auteur du guide, Cimeria."
+ ],
+ "pdf_v2": "carrousel-v2.pdf",
+ "note_v2": "v2 du 15 décembre 2026, diapositive 5 avec Lumo Code en grand à la demande de Mick"
 }
