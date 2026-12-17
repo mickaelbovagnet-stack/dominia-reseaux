@@ -1,0 +1,86 @@
+{
+ "visuels": [
+  {
+   "gabarit": "cas_couverture",
+   "rubrique": "Cas pratique",
+   "fichier": "v1-01-couverture.png",
+   "position": 1,
+   "total": 6,
+   "titre": "Prospection IA, un message pour chaque personne",
+   "sous": "Claude se renseigne sur chaque personne de votre liste, cherche l’angle, écrit puis relit le message à sa place.",
+   "note": "Méthode illustrée par un cas fictif.",
+   "droite": "Faites défiler →",
+   "graphisme": "prospection-ia-claude"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v1-02-etape-1.png",
+   "position": 2,
+   "total": 6,
+   "etapes": 4,
+   "etape": 1,
+   "mot": "La recherche",
+   "ajout": "Pour chaque personne du fichier, recherche son contexte professionnel public. Cite tes sources et sépare l’établi du supposé.",
+   "rend": [
+    "Une fiche par personne, sourcée.",
+    "Les faits, puis les suppositions."
+   ],
+   "reste": "Ouvrir chaque lien. Aucune supposition dans un message.",
+   "lib_reste": "Vous vérifiez"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v1-03-etape-2.png",
+   "position": 3,
+   "total": 6,
+   "etapes": 4,
+   "etape": 2,
+   "mot": "L’angle",
+   "ajout": "Analyse chaque fiche en expert, puis à la place de la personne. Recommande une approche, sans écrire le message.",
+   "rend": [
+    "Une raison légitime d’écrire.",
+    "L’approche conseillée et son risque."
+   ],
+   "reste": "Choisir l’approche. Claude ne connaît que la fiche.",
+   "lib_reste": "Vous décidez"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v1-04-etape-3.png",
+   "position": 4,
+   "total": 6,
+   "etapes": 4,
+   "etape": 3,
+   "mot": "Le message",
+   "ajout": "Écris le message en 90 mots au plus, avec un seul fait vérifié. Relis-le à la place de la personne, puis affine.",
+   "rend": [
+    "Une version affinée par personne.",
+    "Un tableau de contrôle des faits."
+   ],
+   "reste": "Contrôler chaque fait à sa source, puis envoyer vous-même.",
+   "lib_reste": "Vous contrôlez"
+  },
+  {
+   "gabarit": "cas_etape",
+   "fichier": "v1-05-etape-4.png",
+   "position": 5,
+   "total": 6,
+   "etapes": 4,
+   "etape": 4,
+   "mot": "Les relances",
+   "ajout": "Pour chaque personne sans réponse, prépare un argumentaire avec ses objections probables et deux angles de relance.",
+   "rend": [
+    "Trois objections, trois réponses.",
+    "Le moment où cesser d’écrire."
+   ],
+   "reste": "Écrire chaque relance et informer la personne de la collecte de ses données."
+  },
+  {
+   "gabarit": "cas_fin",
+   "fichier": "v1-06-fin.png",
+   "position": 6,
+   "total": 6,
+   "texte": "Le prompt de l’étape 1 est en commentaire. L’article et les quatre prompts sont en lien dans la bio."
+  }
+ ]
+}

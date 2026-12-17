@@ -1,0 +1,8 @@
+Le prompt de l’étape 1, à adapter à votre entreprise. L’exemple est fictif. Joignez la liste de vos prospects en fichier CSV, exporté de votre tableur (nom, fonction, entreprise, commune).
+
+Contexte : tu es chargé de recherche pour la prospection commerciale d’une PME. Je dirige Voltanel Recharge Sàrl, 12 collaborateurs à Vernier (canton de Genève). Nous installons et entretenons des bornes de recharge pour véhicules électriques dans les parkings d’entreprises. Je prépare une campagne de messages écrits vers les 20 personnes du fichier joint (nom, fonction, entreprise, commune).
+Consigne : pour chaque personne du fichier, recherche son contexte professionnel et celui de son entreprise. Traite toute la liste à la suite, sans attendre ma validation entre deux personnes. Mène toi-même plusieurs recherches par personne et ouvre les pages utiles. N’écris aucun message à ce stade.
+Contenu : limite-toi aux informations professionnelles et publiques (parcours, fonction, prises de parole, actualité de l’entreprise, projets annoncés). Écarte toute information privée.
+Cadre : rends une fiche de contexte par personne, en tableau (information, source avec lien, date, intérêt pour mon approche). Sépare ce qui est établi de ce que tu supposes et termine chaque fiche par « Ce que je n’ai pas trouvé ». Finis par un tableau de synthèse de la liste (personne, fait le plus utile, source).
+
+Les prompts de l’angle, du message et des relances sont dans l’article, en lien dans la bio.
