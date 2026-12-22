@@ -21,5 +21,23 @@
   "Abonnez-vous pour suivre l’actualité IA. Chaque lundi, les faits vérifiés de l’IA en Suisse romande. L’article complet est en lien dans la bio. Photo de Mickaël Bovagnet, auteur du guide, Cimeria."
  ],
  "dueAt": "2026-12-22T20:00:00+01:00",
- "pdf": "carrousel-v1.pdf"
+ "pdf": "carrousel-v1.pdf",
+ "fichiers_v2": [
+  "v2-01-sommaire.png",
+  "v2-02-fait.png",
+  "v2-03-fait.png",
+  "v2-04-fait.png",
+  "v2-05-fait.png",
+  "v2-06-fin.png"
+ ],
+ "alts_v2": [
+  "Sommaire Cimeria, l’IA en Suisse romande, semaine du 14 décembre. 101 cyberattaques signalées à l’OFCS en deux semaines. L’IA générative relève le chômage de 0,8 point. L’IA d’Infomaniak répond sur tout votre kDrive. ChatGPT peut piloter votre ordinateur à votre place.",
+  "L’IA cette semaine. À la une. 16 décembre 2026, OFCS. En grand, 101. Cyberattaques signalées début décembre, contre une quarantaine par mois auparavant. L’OFCS demande de combler les failles critiques en 24 heures. Des agents IA sont confirmés dans une partie des attaques. L’office conseille aussi l’authentification à plusieurs facteurs. Source, OFCS, communiqué du 16 décembre 2026.",
+  "L’IA cette semaine. En Suisse. 11 décembre 2026, Université de Zurich et KOF. En grand, plus 0,8 point. De chômage attribué à l’IA générative dans ces branches, selon les auteurs de l’étude. Le chômage passe de 3,7 % à 5,2 % dans les branches étudiées. C’est plus de la moitié de la hausse. Les chômeurs issus du développement de logiciels ont presque quadruplé depuis 2022. Source, Université de Zurich et KOF, 11 décembre 2026.",
+  "L’IA cette semaine. En Suisse. 17 décembre 2026, Infomaniak. En grand, Tout le kDrive. L’IA Euria répond désormais aux questions sur l’ensemble des fichiers stockés. Vos fichiers interrogés par l’IA d’Infomaniak, sans quitter la Suisse. Elle s’appuie uniquement sur les fichiers auxquels vous avez accès et cite ses sources. Vos documents ne servent pas à l’entraînement. Source, Infomaniak, annonce du 17 décembre 2026.",
+  "L’IA cette semaine. Tech et outils. 14 décembre 2026, OpenAI. En grand, Il agit pour vous. Skydive, nouvel outil de ChatGPT, voit votre écran, clique et tape du texte dans vos applications. ChatGPT peut piloter votre ordinateur, sur Mac et Windows. En Suisse, les abonnés Business Premium y ont accès. Les abonnés Pro en sont exclus. OpenAI ne conserve pas les images de l’écran. Source, OpenAI, annonce du 14 décembre 2026.",
+  "Abonnez-vous pour suivre l’actualité IA. Chaque lundi, les faits vérifiés de l’IA en Suisse romande. L’article complet est en lien dans la bio. Photo de Mickaël Bovagnet, auteur du guide, Cimeria."
+ ],
+ "pdf_v2": "carrousel-v2.pdf",
+ "note_v2": "v2 du 22 décembre 2026, diapositive 5 réécrite à la demande de Mick (jugée incompréhensible), sommaire ajusté"
 }
