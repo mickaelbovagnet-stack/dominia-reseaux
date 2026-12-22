@@ -1,0 +1,90 @@
+{
+ "visuels": [
+  {
+   "gabarit": "liste",
+   "fichier": "v1-01-sommaire.png",
+   "rubrique": "L’IA cette semaine",
+   "position": 1,
+   "total": 6,
+   "titre": "L’IA en Suisse romande, semaine du 14 décembre",
+   "sous": "Les faits vérifiés de la semaine, sources à l’appui.",
+   "elements": [
+    [
+     "101 cyberattaques signalées à l’OFCS en deux semaines"
+    ],
+    [
+     "L’IA générative relève le chômage de 0,8 point"
+    ],
+    [
+     "L’IA d’Infomaniak répond sur tout votre kDrive"
+    ],
+    [
+     "ChatGPT pilote vos applications sur Mac et Windows"
+    ]
+   ],
+   "note": "Faites défiler →",
+   "droite": "cimeria.ch"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-02-fait.png",
+   "position": 2,
+   "total": 6,
+   "rubrique": "À la une",
+   "kicker": "16 décembre 2026 · OFCS",
+   "cle": "101",
+   "cle_legende": "Cyberattaques signalées début décembre, contre une quarantaine par mois auparavant.",
+   "titre": "L’OFCS demande de combler les failles critiques en 24 heures",
+   "resume": "Des agents IA sont confirmés dans une partie des attaques. L’office conseille aussi l’authentification à plusieurs facteurs.",
+   "source": "OFCS, communiqué du 16 décembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-03-fait.png",
+   "position": 3,
+   "total": 6,
+   "rubrique": "En Suisse",
+   "kicker": "11 décembre 2026 · Université de Zurich et KOF",
+   "cle": "+0,8 point",
+   "cle_legende": "De chômage attribué à l’IA générative dans ces branches, selon les auteurs de l’étude.",
+   "titre": "Le chômage passe de 3,7 % à 5,2 % dans les branches étudiées",
+   "resume": "C’est plus de la moitié de la hausse. Les chômeurs issus du développement de logiciels ont presque quadruplé depuis 2022.",
+   "source": "Université de Zurich et KOF, 11 décembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-04-fait.png",
+   "position": 4,
+   "total": 6,
+   "rubrique": "En Suisse",
+   "kicker": "17 décembre 2026 · Infomaniak",
+   "cle": "Tout le kDrive",
+   "cle_legende": "L’IA Euria répond désormais aux questions sur l’ensemble des fichiers stockés.",
+   "titre": "Vos fichiers interrogés par l’IA d’Infomaniak, sans quitter la Suisse",
+   "resume": "Elle s’appuie uniquement sur les fichiers auxquels vous avez accès et cite ses sources. Vos documents ne servent pas à l’entraînement.",
+   "source": "Infomaniak, annonce du 17 décembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-05-fait.png",
+   "position": 5,
+   "total": 6,
+   "rubrique": "Tech et outils",
+   "kicker": "14 décembre 2026 · OpenAI",
+   "cle": "Mac et Windows",
+   "cle_legende": "Skydive, dans l’application ChatGPT, voit l’écran, clique et saisit du texte dans vos applications.",
+   "titre": "ChatGPT pilote vos applications, sans l’offre Pro en Suisse",
+   "resume": "L’offre Business Premium y a accès dans le monde entier. Les images de l’écran ne sont jamais conservées, selon OpenAI.",
+   "source": "OpenAI, annonce du 14 décembre 2026"
+  },
+  {
+   "gabarit": "cas_fin",
+   "fichier": "v1-06-fin.png",
+   "position": 6,
+   "total": 6,
+   "rubrique": "Chaque semaine",
+   "titre": "Abonnez-vous pour suivre l’actualité IA.",
+   "texte": "Chaque lundi, les faits vérifiés de l’IA en Suisse romande. L’article complet est en lien dans la bio."
+  }
+ ]
+}
