@@ -75,6 +75,19 @@ Formats d'image unique, à alterner avec les carrousels dans la grille du profil
 - Titres évocateurs, contenu concret (demande de Mick du 28 novembre 2026). Le titre de chaque diapositive donne un avant-goût de ce qu'elle contient, avec un fait précis (durée, chiffre, résultat). Un titre générique comme « Le cours d'initiation d'Anthropic » ou « Le parcours de base » est refusé, on écrit plutôt « De la première conversation aux projets, en 2,5 heures ». Aucune diapositive ne porte un conseil banal ou valable pour tout sujet (par exemple « Refaites chaque leçon sur une tâche réelle »). Chaque diapositive apporte un fait, une mise en garde ou une méthode tirés de l'article.
 - Uniquement les gabarits de `gabarits/generer.py`, sans mise en page improvisée. `apercus/` montre chaque gabarit. Les gabarits `couverture_ia`, `lecon`, `etape_methode`, `capture` et `fin` sont conservés pour l'archive et ne servent plus.
 
+### Écrire une légende pour des humains (demande de Mick du 24 décembre 2026)
+
+Mick a jugé inacceptable la légende LinkedIn de l'actualité du 14 décembre 2026, quatre pavés numérotés collés les uns aux autres, illisible sur téléphone comme sur ordinateur. « On publie pour des humains, pas pour des robots. » Ces règles valent pour LinkedIn, Facebook et Instagram, pour tous les formats, agenda compris.
+
+- Un texte qui se lit d'une traite, comme si l'on racontait la nouvelle à un dirigeant. Le carrousel porte le détail, la légende donne envie de l'ouvrir et dit pourquoi cela compte pour le lecteur.
+- Jamais de faits alignés les uns après les autres, ni en pavés numérotés, ni en puces, ni en lignes à flèches ou à émojis. Pour une actualité, la légende développe le fait le plus utile au lecteur puis évoque les autres en quelques phrases liées. Pour l'agenda, elle met en avant deux ou trois rendez-vous et laisse la liste complète au visuel.
+- La première ligne est une phrase courte qui accroche et se comprend seule, avant le « voir plus ». Jamais un titre du type « L'IA en Suisse romande, les faits de la semaine du… ».
+- Des paragraphes d'une à trois phrases courtes, toujours séparés par une ligne vide. Aucun paragraphe de plus de 300 caractères.
+- 1'000 caractères au plus sur LinkedIn, mots-dièses compris.
+- Les dates complètes, les noms d'offres, les conditions et les références détaillées restent dans l'article, sauf si le lecteur en a besoin pour comprendre. Raccourcir ne change jamais le sens d'un fait.
+- Le lien est seul sur sa ligne, précédé d'une phrase. Trois mots-dièses au plus sur LinkedIn.
+- Contrôle avant dépôt : relire la légende à voix haute, puis vérifier par script les lignes vides, la longueur des paragraphes et le total. Une légende qui ressemble à une fiche ou à un relevé se réécrit.
+
 ### 5. Relire deux fois avant d'envoyer à Mick
 1. En expert des réseaux sociaux : accroche, rythme, lisibilité sur téléphone, appel à l'action.
 2. Dans la peau du client type, un dirigeant de PME romand qui fait défiler Instagram : est-ce clair, crédible, utile et sans jargon ?
@@ -93,11 +106,11 @@ Organisation 6af56cc922ccef12afddbdf0 (« My organization », offre gratuite : 3
 - **Instagram** (6afb1db8ece6dfde5fe5a18f, @cimeria.ch) : metadata `{type: "post", shouldShareToFeed: true}`, un texte alternatif par image.
   - Légende dans cet ordre : accroche, conditions de réussite, exemple, nuance (« le jugement reste le vôtre »), appel à enregistrer, renvoi au premier commentaire et à la bio, 5 hashtags.
   - Le premier commentaire n'est pas programmable sur l'offre gratuite de Buffer (refus vérifié le 17 novembre 2026). Il est écrit dans `premier-commentaire.txt` et recopié dans le document du projet Claude `claude/premiers-commentaires-instagram.md`, où Mick le copie depuis son téléphone pour le poster à la main juste après la publication.
-- **LinkedIn** (6afb14e7ece6dfde5fe50e82, page cimeria-ch) : le même carrousel en document PDF, avec une légende plus développée et un lien direct vers l'article.
+- **LinkedIn** (6afb14e7ece6dfde5fe50e82, page cimeria-ch) : le même carrousel en document PDF, avec une légende rédigée selon la section « Écrire une légende pour des humains » et un lien direct vers l'article.
 - **Facebook** (6afb1540ece6dfde5fe51193, page cimeria.ch) : les mêmes images en album, avec une légende proche d'Instagram et un lien direct vers l'article.
 
 ### 8. Soumettre à Mick
-Envoyer la planche, le premier commentaire et un court récapitulatif. Mick valide. Il publie lui-même ou demande à Claude de publier depuis Buffer, dans l'ordre chronologique des articles (le plus ancien d'abord, pour l'ordre de la grille Instagram). Mick poste ensuite le premier commentaire à la main. Quand un visuel contient un portrait généré, le récapitulatif le signale pour qu'il active l'étiquette IA d'Instagram.
+Envoyer la planche, le texte complet des légendes tel qu'il s'affichera (lignes vides comprises), le premier commentaire et un court récapitulatif. Mick valide. Il publie lui-même ou demande à Claude de publier depuis Buffer, dans l'ordre chronologique des articles (le plus ancien d'abord, pour l'ordre de la grille Instagram). Mick poste ensuite le premier commentaire à la main. Quand un visuel contient un portrait généré, le récapitulatif le signale pour qu'il active l'étiquette IA d'Instagram.
 
 ## Version allégée pour l'actualité
 
@@ -110,7 +123,8 @@ Envoyer la planche, le premier commentaire et un court récapitulatif. Mick vali
    - une fiduciaire : protection des données, accès à sécuriser, règles de conformité.
 
    Un fait qui ne change rien pour une PME romande (par exemple un changement de direction chez un géant de la tech) est écarté du carrousel, même s'il figure dans les points clés de l'article. Les corrections sont appliquées avant le dépôt dans Buffer.
-5. Brouillons LinkedIn et Facebook déposés dans Buffer avant 8 h.
+5. Légendes rédigées selon la section « Écrire une légende pour des humains ».
+6. Brouillons LinkedIn et Facebook déposés dans Buffer avant 8 h.
 
 ## Plan de communication automatisé (validé par Mick le 17 novembre 2026, simplifié le même jour)
 
