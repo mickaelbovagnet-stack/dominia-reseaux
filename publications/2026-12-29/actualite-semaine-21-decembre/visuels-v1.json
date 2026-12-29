@@ -1,0 +1,82 @@
+{
+ "visuels": [
+  {
+   "gabarit": "liste",
+   "fichier": "v1-01-sommaire.png",
+   "rubrique": "L’IA cette semaine",
+   "position": 1,
+   "total": 6,
+   "titre": "L’IA en Suisse romande, semaine du 21 décembre",
+   "sous": "Les faits vérifiés de la semaine, sources à l’appui.",
+   "elements": [
+    ["Claude passe à la version 5.6, aussi en gratuit"],
+    ["Proton traduit 75 langues depuis la Suisse et l’Europe"],
+    ["Les nouveaux modèles Claude arrivent dans Copilot"],
+    ["Claude Enterprise change ses réglages le 5 janvier"]
+   ],
+   "note": "Faites défiler →",
+   "droite": "cimeria.ch"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-02-fait.png",
+   "position": 2,
+   "total": 6,
+   "rubrique": "À la une",
+   "kicker": "21 décembre 2026 · Anthropic",
+   "cle": "94 %",
+   "cle_legende": "Des erreurs retrouvées par Sonnet 5.6 dans 540 pages de documents d’entreprise, contre 65 % pour Sonnet 5.5.",
+   "titre": "Sonnet 5.6 devient le modèle par défaut de Claude gratuit",
+   "resume": "Opus 5.6 mène des tâches complexes pendant des heures avec peu d’intervention. Le score de 94 % vient de l’essai d’un testeur externe.",
+   "source": "Anthropic, annonce du 21 décembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-03-fait.png",
+   "position": 3,
+   "total": 6,
+   "rubrique": "En Suisse",
+   "kicker": "21 décembre 2026 · Proton",
+   "cle": "75 langues",
+   "cle_legende": "Traduites gratuitement par Proton Translate, pour du texte, des images et des documents, même sans compte.",
+   "titre": "Un traducteur confidentiel de Proton, hébergé en Suisse et en Europe",
+   "resume": "Les données sont chiffrées avant de quitter votre appareil. Proton ne garde aucun journal des requêtes et ne s’en sert pas pour entraîner son IA.",
+   "source": "Proton, annonce du 21 décembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-04-fait.png",
+   "position": 4,
+   "total": 6,
+   "rubrique": "Tech et outils",
+   "kicker": "22 décembre 2026 · Microsoft",
+   "cle": "Dans Copilot",
+   "cle_legende": "Claude Opus 5.6 et Sonnet 5.6 arrivent dans Word, Excel, PowerPoint et Copilot Chat pour les utilisateurs éligibles.",
+   "titre": "L’administrateur Microsoft 365 décide de l’accès aux modèles Claude",
+   "resume": "Avec Sonnet 5.6, Anthropic ne conserve aucune donnée. Pour Opus 5.6, certaines organisations doivent accepter la conservation des données.",
+   "source": "Microsoft, annonce du 22 décembre 2026"
+  },
+  {
+   "gabarit": "fait_cle",
+   "fichier": "v1-05-fait.png",
+   "position": 5,
+   "total": 6,
+   "rubrique": "À la une",
+   "kicker": "21 décembre 2026 · Anthropic",
+   "cle": "5 janvier",
+   "cle_legende": "Anthropic modifie ce jour-là l’accès et les réglages par défaut des modèles 5.6 dans le forfait Enterprise.",
+   "titre": "Claude Enterprise, vos réglages changent le 5 janvier sauf refus",
+   "resume": "Les deux modèles y sont désactivés par défaut. Un propriétaire de l’organisation peut les activer ou refuser le changement avant cette date.",
+   "source": "Anthropic, annonce du 21 décembre 2026"
+  },
+  {
+   "gabarit": "cas_fin",
+   "fichier": "v1-06-fin.png",
+   "position": 6,
+   "total": 6,
+   "rubrique": "Chaque semaine",
+   "titre": "Abonnez-vous pour suivre l’actualité IA.",
+   "texte": "Chaque lundi, les faits vérifiés de l’IA en Suisse romande. L’article complet est en lien dans la bio."
+  }
+ ]
+}
