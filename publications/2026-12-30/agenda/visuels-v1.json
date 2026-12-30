@@ -1,0 +1,35 @@
+{
+ "visuels": [
+  {
+   "gabarit": "agenda",
+   "fichier": "v1-01-agenda.png",
+   "rubrique": "Agenda",
+   "position": 1,
+   "total": 2,
+   "titre": "Cinq rendez-vous IA d’ici mi-mars",
+   "sous": "L’année commence le 14 janvier par un forum gratuit du canton de Genève pour les PME.",
+   "evenements": [
+    {"date": "14 janv.", "titre": "Forum économie numérique", "lieu": "Genève · Canton de Genève"},
+    {"date": "19 janv.", "titre": "Séance d’information, programme IA pour cadres", "lieu": "En ligne, en anglais · EPFL"},
+    {"date": "17 au 19 févr.", "titre": "AI Days 2027", "lieu": "Genève, Yverdon, Fribourg · HES-SO"},
+    {"date": "9 mars", "titre": "Conférence de Dominique Bourg sur l’IA", "lieu": "Carouge · HES-SO Genève"},
+    {"date": "9 au 11 mars", "titre": "AMLD Intelligence Summit", "lieu": "Lausanne · EPFL"}
+   ],
+   "note": "Faites défiler →"
+  },
+  {
+   "gabarit": "agenda",
+   "fichier": "v1-02-agenda.png",
+   "rubrique": "Agenda",
+   "position": 2,
+   "total": 2,
+   "titre": "Deux sommets sur l’IA à Genève en juin",
+   "sous": "Le Geneva AI Summit de la Confédération porte sur la gouvernance de l’IA.",
+   "evenements": [
+    {"date": "10 au 14 mai", "titre": "Innovate with AI and Tech", "lieu": "Lausanne · IMD"},
+    {"date": "21 et 22 juin", "titre": "Geneva AI Summit 2027", "lieu": "Genève, Palexpo · Confédération suisse"},
+    {"date": "21 au 24 juin", "titre": "AI for Good Global Summit 2027", "lieu": "Genève, Palexpo · UIT"}
+   ]
+  }
+ ]
+}
